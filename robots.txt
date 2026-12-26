@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mahiontech-site.vercel.app/sitemap.xml
