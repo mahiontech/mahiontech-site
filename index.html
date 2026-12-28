@@ -1,51 +1,89 @@
+
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="google-site-verification" content="HkJjAYMdqwOh1xu6cvEzMGhNGXyCcl_2YaYD1JcpEVU" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-  name="description"
-  content="Mahion Tech Solutions provides professional website development, mobile app development, custom software solutions, and digital services to help businesses grow."
-/>
-    <meta name="theme-color" content="#0f172a" />
-    <meta name="keywords" content="digital strategy, web development, mobile apps, cloud solutions, Mahion Tech Solutions" />
+
+    <!-- Primary SEO -->
+    <title>Mahion Tech Solutions | Official Website</title>
+
+    <meta name="description" content="Mahion Tech Solutions is an MSME-registered software company in Vijayawada, Andhra Pradesh, providing website development, mobile app development, custom software solutions, IT training and internship programs." />
+
+    <meta name="author" content="Mahion Tech Solutions" />
     <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Canonical URL -->
     <link rel="canonical" href="https://mahiontech.in/" />
+
+    <!-- Google Verification -->
+    <meta name="google-site-verification" content="HkJjAYMdqwOh1xu6cvEzMGhNGXyCcl_2YaYD1JcpEVU" />
     <meta name="google-site-verification" content="n9TyJN9KlPBPqGIRy0C9fxmvyLNte09wJG1keIAYdVw" />
     <meta name="google-site-verification" content="pErFqCYDW6tulnam_clNTa4IdMb0vFbwPEHQHogyHh4" />
-    <title>Mahion Tech Solutions | Web Development & Mobile App Development</title>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mahion Tech Solutions" />
+    <meta property="og:title" content="Mahion Tech Solutions | Official Website" />
+    <meta property="og:description" content="Mahion Tech Solutions provides professional website development, mobile applications, software solutions, IT training and digital services." />
+    <meta property="og:url" content="https://mahiontech.in/" />
+    <meta property="og:image" content="https://mahiontech.in/assets/logo-fad81504.jpeg" />
+    <meta property="og:image:alt" content="Mahion Tech Solutions Logo" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mahion Tech Solutions | Official Website" />
+    <meta name="twitter:description" content="Official website of Mahion Tech Solutions, a software development and IT training company." />
+    <meta name="twitter:image" content="https://mahiontech.in/assets/logo-fad81504.jpeg" />
+
+    <!-- Google Structured Data -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Mahion Tech Solutions",
-  "url": "https://mahiontech.in/",
-  "description": "Mahion Tech Solutions provides website development, mobile app development and digital solutions for businesses."
-}
-</script>
-
-    <!-- Open Graph Meta Tags -->
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Mahion Tech Solutions" />
-<meta property="og:title" content="Mahion Tech Solutions | Web Development & Mobile App Development" />
-<meta
-  property="og:description"
-  content="Mahion Tech Solutions provides professional website development, mobile app development, custom software solutions, and digital services to help businesses grow."
-/>
-<meta property="og:url" content="https://mahiontech.in/" />
-<meta property="og:image" content="https://mahiontech.in/assets/logo-fad81504.jpeg" />
-<meta property="og:image:alt" content="Mahion Tech Solutions Logo" />
-
-<!-- Twitter Card Meta Tags -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Mahion Tech Solutions | Web Development & Mobile App Development" />
-<meta
-  name="twitter:description"
-  content="Professional website development, mobile apps, and custom software solutions for businesses."
-/>
-<meta name="twitter:image" content="https://mahiontech.in/assets/logo-fad81504.jpeg" />
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://mahiontech.in/#organization",
+          "name": "Mahion Tech Solutions",
+          "url": "https://mahiontech.in/",
+          "logo": "https://mahiontech.in/assets/logo-fad81504.jpeg",
+          "description": "Mahion Tech Solutions is an MSME-registered software development and IT training company in Andhra Pradesh, India.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Vijayawada",
+            "addressRegion": "Andhra Pradesh",
+            "addressCountry": "IN"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://mahiontech.in/#website",
+          "name": "Mahion Tech Solutions",
+          "url": "https://mahiontech.in/",
+          "publisher": {
+            "@id": "https://mahiontech.in/#organization"
+          },
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://mahiontech.in/#homepage",
+          "name": "Mahion Tech Solutions | Official Website",
+          "url": "https://mahiontech.in/",
+          "isPartOf": {
+            "@id": "https://mahiontech.in/#website"
+          },
+          "about": {
+            "@id": "https://mahiontech.in/#organization"
+          }
+        }
+      ]
+    }
+    </script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
