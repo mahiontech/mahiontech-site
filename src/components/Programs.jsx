@@ -20,16 +20,18 @@ const Programs = () => {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
 
         {/* Heading */}
-        <h1 className="text-4xl md:text-5xl font-bold text-center mb-4 text-slate-900">
+        <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 text-slate-900">
           Our{" "}
           <span className="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
             Programs
           </span>
-        </h1>
+        </h2>
 
         <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
-          Gain real-world skills through industry-focused internships and
-          technical training programs designed for career growth.
+          Mahion Tech Solutions offers industry-focused
+          internships and technical training programs
+          designed to develop real-world skills and
+          support career growth.
         </p>
 
         {/* Tabs */}
